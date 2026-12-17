@@ -5,7 +5,7 @@ variable "GIT_SHA" {}
 
 variable "VERSION" {
   // renovate: datasource=github-releases depName=ackness/covel
-  default = "v0.0.58"
+  default = "v0.0.59"
 }
 
 group "default" {

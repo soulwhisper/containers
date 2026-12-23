@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1@sha256:ecfaec9ed6d810b56388c508f4121597bfbba70d41a6dfeee4d8cad5f295fc32
 
-ARG VERSION=v4.7.7@sha256:2a402dc8cbe692b89eb778cfaf183cea349e222e5a96c3fbe809c2ef75e9aca7
+ARG VERSION=v4.7.8@sha256:6f4b3e3c3a5309c4199d7156ddc8d28de3186edfaaf5c92fbf0e6bfca6f93180
 
 FROM netboxcommunity/netbox:${VERSION}
 
